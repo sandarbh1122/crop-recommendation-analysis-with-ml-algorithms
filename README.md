@@ -1,6 +1,6 @@
-# Crop Recommendation Analysis
+# Crop Recommendation Analysis with ML Algorithms
 
-A machine learning project that analyzes soil and climate data to recommend the best crops for cultivation.
+A comprehensive machine learning project that analyzes soil and climate data to recommend the best crops for cultivation using multiple ML algorithms.
 
 ## Overview
 
@@ -35,7 +35,7 @@ The analysis uses the Crop Recommendation Dataset containing 2200+ samples with 
 1. Clone this repository:
 ```bash
 git clone <your-repo-url>
-cd crop-recommendation-analysis
+cd crop-recommendation-analysis-with-ml-algorithms
 ```
 
 2. Install required packages:
